@@ -1,0 +1,92 @@
+[
+  {
+    "scene_id": "messi_transition",
+    "title": "Messi Transition Through the Right Half-Space",
+    "frames": [
+      {
+        "structured_input": {
+          "subject": "Messi",
+          "ball_status": "ground",
+          "ball_owner": "Messi",
+          "time_id": 12,
+          "clock": "12'",
+          "touch_event": {"player": "Messi"},
+          "nearby_opponent_count": 2,
+          "nearby_teammate_count": 1,
+          "surrounding_players": [
+            {"name": "Messi", "side": "self", "relative_position": "center", "movement_direction": "forward"},
+            {"name": "Van Dijk", "side": "opponent", "relative_position": "front-left", "movement_direction": "backward"},
+            {"name": "Alba", "side": "teammate", "relative_position": "left", "movement_direction": "forward"}
+          ]
+        },
+        "commentator_say": "The commentator says: \"Messi carries forward with Alba outside him and Van Dijk dropping in front.\"",
+        "visualization": {
+          "ball": {"x": 63, "y": 34, "owner": "Messi"},
+          "players": [
+            {"name": "Messi", "team": "Blue", "x": 63, "y": 34},
+            {"name": "Alba", "team": "Blue", "x": 58, "y": 22},
+            {"name": "Martinez", "team": "Blue", "x": 49, "y": 30},
+            {"name": "Van Dijk", "team": "Red", "x": 46, "y": 30},
+            {"name": "Konate", "team": "Red", "x": 38, "y": 36}
+          ]
+        }
+      },
+      {
+        "structured_input": {
+          "subject": "Messi",
+          "ball_status": "ground",
+          "ball_owner": "Messi",
+          "time_id": 13,
+          "clock": "12'",
+          "touch_event": {"player": "Messi"},
+          "nearby_opponent_count": 2,
+          "nearby_teammate_count": 1,
+          "surrounding_players": [
+            {"name": "Messi", "side": "self", "relative_position": "center", "movement_direction": "forward-left"},
+            {"name": "Van Dijk", "side": "opponent", "relative_position": "front-center", "movement_direction": "forward"},
+            {"name": "Alba", "side": "teammate", "relative_position": "left", "movement_direction": "forward"}
+          ]
+        },
+        "commentator_say": "The commentator says: \"Messi cuts across the defender, and Alba keeps charging down the outside lane.\"",
+        "visualization": {
+          "ball": {"x": 55, "y": 31, "owner": "Messi"},
+          "players": [
+            {"name": "Messi", "team": "Blue", "x": 55, "y": 31},
+            {"name": "Alba", "team": "Blue", "x": 52, "y": 18},
+            {"name": "Martinez", "team": "Blue", "x": 44, "y": 28},
+            {"name": "Van Dijk", "team": "Red", "x": 48, "y": 30},
+            {"name": "Konate", "team": "Red", "x": 35, "y": 38}
+          ]
+        }
+      },
+      {
+        "structured_input": {
+          "subject": "Messi",
+          "ball_status": "ground",
+          "ball_owner": "Messi",
+          "time_id": 14,
+          "clock": "12'",
+          "touch_event": {"player": "Messi"},
+          "nearby_opponent_count": 1,
+          "nearby_teammate_count": 1,
+          "surrounding_players": [
+            {"name": "Messi", "side": "self", "relative_position": "center", "movement_direction": "hold"},
+            {"name": "Van Dijk", "side": "opponent", "relative_position": "front-left", "movement_direction": "forward"},
+            {"name": "Alba", "side": "teammate", "relative_position": "left", "movement_direction": "forward"}
+          ]
+        },
+        "commentator_say": "The commentator says: \"Messi slows at the edge of the area, with Alba still available to his left.\"",
+        "visualization": {
+          "ball": {"x": 41, "y": 29, "owner": "Messi"},
+          "players": [
+            {"name": "Messi", "team": "Blue", "x": 41, "y": 29},
+            {"name": "Alba", "team": "Blue", "x": 38, "y": 16},
+            {"name": "Martinez", "team": "Blue", "x": 32, "y": 24},
+            {"name": "Van Dijk", "team": "Red", "x": 35, "y": 24},
+            {"name": "Konate", "team": "Red", "x": 28, "y": 34}
+          ]
+        }
+      }
+    ]
+  }
+]
