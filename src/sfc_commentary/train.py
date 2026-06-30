@@ -28,7 +28,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--max-target-length", type=int, default=96)
     parser.add_argument("--learning-rate", type=float, default=2e-4)
     parser.add_argument("--weight-decay", type=float, default=0.01)
-    parser.add_argument("--num-train-epochs", type=int, default=12)
+    parser.add_argument("--num-train-epochs", type=int, default=8)
     parser.add_argument("--per-device-train-batch-size", type=int, default=4)
     parser.add_argument("--per-device-eval-batch-size", type=int, default=4)
     parser.add_argument("--gradient-accumulation-steps", type=int, default=2)

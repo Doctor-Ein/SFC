@@ -13,15 +13,6 @@ def _join_items(items: list[str]) -> str:
     return "; ".join(item for item in items if item)
 
 
-def _stringify_touch_event(touch_event: Any) -> str:
-    if isinstance(touch_event, dict):
-        player = touch_event.get("player", "unknown")
-        return f"touch_player={player}"
-    if touch_event:
-        return f"touch_player={touch_event}"
-    return "touch_player=none"
-
-
 def _stringify_surrounding_players(players: list[dict[str, Any]]) -> str:
     chunks: list[str] = []
     for index, player in enumerate(players, start=1):
@@ -41,25 +32,22 @@ def _stringify_surrounding_players(players: list[dict[str, Any]]) -> str:
 def linearize_structured_input(structured_input: dict[str, Any]) -> str:
     """Convert a low-semantic football state slice into a stable text prompt for BART."""
     subject = structured_input.get("subject", "Unknown subject")
-    ball_status = structured_input.get("ball_status", "unknown")
-    ball_owner = structured_input.get("ball_owner", "none")
-    time_id = structured_input.get("time_id", "unknown")
-    clock = structured_input.get("clock", "unknown")
-    touch_event = structured_input.get("touch_event")
-    nearby_opponent_count = structured_input.get("nearby_opponent_count", 0)
-    nearby_teammate_count = structured_input.get("nearby_teammate_count", 0)
+    ball_status = structured_input.get("ball_status")
+    clock = structured_input.get("clock")
+    ball_control_state = structured_input.get("ball_control_state")
     surrounding_players = structured_input.get("surrounding_players", [])
 
-    fields = [
-        f"subject={subject}",
-        f"ball_status={ball_status}",
-        f"ball_owner={ball_owner}",
-        f"time_id={time_id}",
-        f"clock={clock}",
-        _stringify_touch_event(touch_event),
-        f"nearby_opponent_count={nearby_opponent_count}",
-        f"nearby_teammate_count={nearby_teammate_count}",
-    ]
+    fields = [f"subject={subject}"]
+    if ball_status:
+        fields.append(f"ball_status={ball_status}")
+    if clock:
+        fields.append(f"clock={clock}")
+    if ball_control_state:
+        fields.append(f"ball_control_state={ball_control_state}")
+    if "nearby_opponent_count" in structured_input:
+        fields.append(f"nearby_opponent_count={structured_input['nearby_opponent_count']}")
+    if "nearby_teammate_count" in structured_input:
+        fields.append(f"nearby_teammate_count={structured_input['nearby_teammate_count']}")
     if surrounding_players:
         fields.append(_stringify_surrounding_players(surrounding_players))
 

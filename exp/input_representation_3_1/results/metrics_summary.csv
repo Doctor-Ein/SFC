@@ -1,0 +1,5 @@
+group,description,eval_loss,bleu,rouge_l,exact_match_rate,valid_count
+A,Named stable structured text,0.0032635873649269342,1.0,1.0,1.0,12
+B,Stable value-only sequence without field names,0.007720975670963526,1.0,1.0,1.0,12
+C,Named fields with deterministic shuffled order,0.04613519087433815,0.9265327789145702,0.9586834733893558,0.75,12
+D,Compact raw-feature style encoding,0.004531446844339371,1.0,1.0,1.0,12

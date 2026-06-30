@@ -1,89 +1,211 @@
 [
   {
-    "scene_id": "messi_transition",
-    "title": "Messi Transition Through the Right Half-Space",
+    "scene_id": "slow_overlap_wait",
+    "title": "Minimal overlap board",
     "frames": [
       {
+        "duration": 1.2,
         "structured_input": {
           "subject": "Messi",
           "ball_status": "ground",
-          "ball_owner": "Messi",
-          "time_id": 12,
-          "clock": "12'",
-          "touch_event": {"player": "Messi"},
-          "nearby_opponent_count": 2,
+          "clock": "11'",
+          "ball_control_state": "overlap_isolate_defender",
+          "nearby_opponent_count": 1,
           "nearby_teammate_count": 1,
           "surrounding_players": [
             {"name": "Messi", "side": "self", "relative_position": "center", "movement_direction": "forward"},
-            {"name": "Van Dijk", "side": "opponent", "relative_position": "front-left", "movement_direction": "backward"},
-            {"name": "Alba", "side": "teammate", "relative_position": "left", "movement_direction": "forward"}
+            {"name": "Van Dijk", "side": "opponent", "relative_position": "front-left", "movement_direction": "side-left"},
+            {"name": "Dani Alves", "side": "teammate", "relative_position": "outside-left", "movement_direction": "forward"}
           ]
         },
-        "commentator_say": "The commentator says: \"Messi carries forward with Alba outside him and Van Dijk dropping in front.\"",
-        "visualization": {
-          "ball": {"x": 63, "y": 34, "owner": "Messi"},
+        "commentator_say": "The commentator says: \"Messi faces Van Dijk on the left side.\"",
+        "board": {
+          "ball": {"x": 62, "y": 34},
           "players": [
-            {"name": "Messi", "team": "Blue", "x": 63, "y": 34},
-            {"name": "Alba", "team": "Blue", "x": 58, "y": 22},
-            {"name": "Martinez", "team": "Blue", "x": 49, "y": 30},
-            {"name": "Van Dijk", "team": "Red", "x": 46, "y": 30},
-            {"name": "Konate", "team": "Red", "x": 38, "y": 36}
+            {"id": "messi", "number": 10, "team": "Blue", "x": 62, "y": 34},
+            {"id": "alves", "number": 2, "team": "Blue", "x": 51, "y": 17},
+            {"id": "vandijk", "number": 4, "team": "Red", "x": 49, "y": 31}
           ]
         }
       },
       {
+        "duration": 1.2,
         "structured_input": {
           "subject": "Messi",
           "ball_status": "ground",
-          "ball_owner": "Messi",
-          "time_id": 13,
           "clock": "12'",
-          "touch_event": {"player": "Messi"},
-          "nearby_opponent_count": 2,
-          "nearby_teammate_count": 1,
-          "surrounding_players": [
-            {"name": "Messi", "side": "self", "relative_position": "center", "movement_direction": "forward-left"},
-            {"name": "Van Dijk", "side": "opponent", "relative_position": "front-center", "movement_direction": "forward"},
-            {"name": "Alba", "side": "teammate", "relative_position": "left", "movement_direction": "forward"}
-          ]
-        },
-        "commentator_say": "The commentator says: \"Messi cuts across the defender, and Alba keeps charging down the outside lane.\"",
-        "visualization": {
-          "ball": {"x": 55, "y": 31, "owner": "Messi"},
-          "players": [
-            {"name": "Messi", "team": "Blue", "x": 55, "y": 31},
-            {"name": "Alba", "team": "Blue", "x": 52, "y": 18},
-            {"name": "Martinez", "team": "Blue", "x": 44, "y": 28},
-            {"name": "Van Dijk", "team": "Red", "x": 48, "y": 30},
-            {"name": "Konate", "team": "Red", "x": 35, "y": 38}
-          ]
-        }
-      },
-      {
-        "structured_input": {
-          "subject": "Messi",
-          "ball_status": "ground",
-          "ball_owner": "Messi",
-          "time_id": 14,
-          "clock": "12'",
-          "touch_event": {"player": "Messi"},
+          "ball_control_state": "overlap_wait_runner",
           "nearby_opponent_count": 1,
           "nearby_teammate_count": 1,
           "surrounding_players": [
             {"name": "Messi", "side": "self", "relative_position": "center", "movement_direction": "hold"},
-            {"name": "Van Dijk", "side": "opponent", "relative_position": "front-left", "movement_direction": "forward"},
-            {"name": "Alba", "side": "teammate", "relative_position": "left", "movement_direction": "forward"}
+            {"name": "Van Dijk", "side": "opponent", "relative_position": "front-left", "movement_direction": "side-left"},
+            {"name": "Dani Alves", "side": "teammate", "relative_position": "outside-left", "movement_direction": "forward"}
           ]
         },
-        "commentator_say": "The commentator says: \"Messi slows at the edge of the area, with Alba still available to his left.\"",
-        "visualization": {
-          "ball": {"x": 41, "y": 29, "owner": "Messi"},
+        "commentator_say": "The commentator says: \"Messi slows down and waits for Dani Alves outside him.\"",
+        "board": {
+          "ball": {"x": 58, "y": 33},
           "players": [
-            {"name": "Messi", "team": "Blue", "x": 41, "y": 29},
-            {"name": "Alba", "team": "Blue", "x": 38, "y": 16},
-            {"name": "Martinez", "team": "Blue", "x": 32, "y": 24},
-            {"name": "Van Dijk", "team": "Red", "x": 35, "y": 24},
-            {"name": "Konate", "team": "Red", "x": 28, "y": 34}
+            {"id": "messi", "number": 10, "team": "Blue", "x": 58, "y": 33},
+            {"id": "alves", "number": 2, "team": "Blue", "x": 47, "y": 14},
+            {"id": "vandijk", "number": 4, "team": "Red", "x": 47, "y": 30}
+          ]
+        }
+      },
+      {
+        "duration": 1.2,
+        "structured_input": {
+          "subject": "Messi",
+          "ball_status": "ground",
+          "clock": "13'",
+          "ball_control_state": "overlap_release_pass",
+          "nearby_opponent_count": 1,
+          "nearby_teammate_count": 1,
+          "surrounding_players": [
+            {"name": "Messi", "side": "self", "relative_position": "center", "movement_direction": "inside-left"},
+            {"name": "Van Dijk", "side": "opponent", "relative_position": "front-left", "movement_direction": "side-left"},
+            {"name": "Dani Alves", "side": "teammate", "relative_position": "outside-left", "movement_direction": "forward"}
+          ]
+        },
+        "commentator_say": "The commentator says: \"Messi releases the pass into Dani Alves's overlap.\"",
+        "board": {
+          "ball": {"x": 54, "y": 32},
+          "players": [
+            {"id": "messi", "number": 10, "team": "Blue", "x": 54, "y": 32},
+            {"id": "alves", "number": 2, "team": "Blue", "x": 43, "y": 11},
+            {"id": "vandijk", "number": 4, "team": "Red", "x": 45, "y": 29}
+          ]
+        }
+      },
+      {
+        "duration": 1.6,
+        "structured_input": {
+          "subject": "Dani Alves",
+          "ball_status": "ground",
+          "clock": "14'",
+          "ball_control_state": "overlap_carry_lane",
+          "nearby_opponent_count": 1,
+          "nearby_teammate_count": 1,
+          "surrounding_players": [
+            {"name": "Dani Alves", "side": "self", "relative_position": "outside-left", "movement_direction": "forward"},
+            {"name": "Van Dijk", "side": "opponent", "relative_position": "inside-right", "movement_direction": "backward"},
+            {"name": "Messi", "side": "teammate", "relative_position": "inside-right", "movement_direction": "hold"}
+          ]
+        },
+        "commentator_say": "The commentator says: \"Dani Alves carries down the outside, and Messi's delay has created the whole move.\"",
+        "board": {
+          "ball": {"x": 42, "y": 12},
+          "players": [
+            {"id": "messi", "number": 10, "team": "Blue", "x": 52, "y": 31},
+            {"id": "alves", "number": 2, "team": "Blue", "x": 42, "y": 12},
+            {"id": "vandijk", "number": 4, "team": "Red", "x": 44, "y": 28}
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "scene_id": "underlap_inside_channel",
+    "title": "Minimal underlap board",
+    "frames": [
+      {
+        "duration": 1.2,
+        "structured_input": {
+          "subject": "Messi",
+          "ball_status": "ground",
+          "clock": "21'",
+          "ball_control_state": "underlap_isolate_defender",
+          "nearby_opponent_count": 1,
+          "nearby_teammate_count": 1,
+          "surrounding_players": [
+            {"name": "Messi", "side": "self", "relative_position": "center", "movement_direction": "forward"},
+            {"name": "Van Dijk", "side": "opponent", "relative_position": "front-left", "movement_direction": "side-left"},
+            {"name": "Pedri", "side": "teammate", "relative_position": "inside-left", "movement_direction": "forward"}
+          ]
+        },
+        "commentator_say": "The commentator says: \"Messi faces Van Dijk on the left side.\"",
+        "board": {
+          "ball": {"x": 62, "y": 34},
+          "players": [
+            {"id": "messi", "number": 10, "team": "Blue", "x": 62, "y": 34},
+            {"id": "pedri", "number": 8, "team": "Blue", "x": 55, "y": 39},
+            {"id": "vandijk", "number": 4, "team": "Red", "x": 49, "y": 31}
+          ]
+        }
+      },
+      {
+        "duration": 1.2,
+        "structured_input": {
+          "subject": "Messi",
+          "ball_status": "ground",
+          "clock": "22'",
+          "ball_control_state": "underlap_wait_runner",
+          "nearby_opponent_count": 1,
+          "nearby_teammate_count": 1,
+          "surrounding_players": [
+            {"name": "Messi", "side": "self", "relative_position": "center", "movement_direction": "hold"},
+            {"name": "Van Dijk", "side": "opponent", "relative_position": "front-left", "movement_direction": "outside-left"},
+            {"name": "Pedri", "side": "teammate", "relative_position": "inside-left", "movement_direction": "forward-right"}
+          ]
+        },
+        "commentator_say": "The commentator says: \"Messi slows down and waits for Pedri underneath.\"",
+        "board": {
+          "ball": {"x": 58, "y": 33},
+          "players": [
+            {"id": "messi", "number": 10, "team": "Blue", "x": 58, "y": 33},
+            {"id": "pedri", "number": 8, "team": "Blue", "x": 52, "y": 37},
+            {"id": "vandijk", "number": 4, "team": "Red", "x": 47, "y": 30}
+          ]
+        }
+      },
+      {
+        "duration": 1.2,
+        "structured_input": {
+          "subject": "Messi",
+          "ball_status": "ground",
+          "clock": "23'",
+          "ball_control_state": "underlap_release_pass",
+          "nearby_opponent_count": 1,
+          "nearby_teammate_count": 1,
+          "surrounding_players": [
+            {"name": "Messi", "side": "self", "relative_position": "center", "movement_direction": "outside-left"},
+            {"name": "Van Dijk", "side": "opponent", "relative_position": "front-left", "movement_direction": "outside-left"},
+            {"name": "Pedri", "side": "teammate", "relative_position": "inside-left", "movement_direction": "forward-right"}
+          ]
+        },
+        "commentator_say": "The commentator says: \"Messi slips the pass into Pedri's underlap.\"",
+        "board": {
+          "ball": {"x": 54, "y": 35},
+          "players": [
+            {"id": "messi", "number": 10, "team": "Blue", "x": 54, "y": 32},
+            {"id": "pedri", "number": 8, "team": "Blue", "x": 49, "y": 35},
+            {"id": "vandijk", "number": 4, "team": "Red", "x": 45, "y": 29}
+          ]
+        }
+      },
+      {
+        "duration": 1.6,
+        "structured_input": {
+          "subject": "Pedri",
+          "ball_status": "ground",
+          "clock": "24'",
+          "ball_control_state": "underlap_carry_inside",
+          "nearby_opponent_count": 1,
+          "nearby_teammate_count": 1,
+          "surrounding_players": [
+            {"name": "Pedri", "side": "self", "relative_position": "inside-left", "movement_direction": "forward-right"},
+            {"name": "Van Dijk", "side": "opponent", "relative_position": "outside-right", "movement_direction": "backward"},
+            {"name": "Messi", "side": "teammate", "relative_position": "outside-right", "movement_direction": "hold"}
+          ]
+        },
+        "commentator_say": "The commentator says: \"Pedri carries through the inside channel, and Messi's delay has opened the move.\"",
+        "board": {
+          "ball": {"x": 46, "y": 34},
+          "players": [
+            {"id": "messi", "number": 10, "team": "Blue", "x": 52, "y": 31},
+            {"id": "pedri", "number": 8, "team": "Blue", "x": 46, "y": 34},
+            {"id": "vandijk", "number": 4, "team": "Red", "x": 44, "y": 28}
           ]
         }
       }

@@ -1,1 +1,63 @@
+# OS files
 .DS_Store
+Thumbs.db
+
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Virtual environments and local env files
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Local temporary files
+*.log
+tmp_*
+.tmp_*/
+.codex/
+.agents/
+
+# Training/model artifacts
+outputs/**
+!outputs/
+!outputs/loss_curves/
+!outputs/loss_curves/**
+
+# Experiment artifacts
+exp/**/models/**
+
+# Hugging Face / PyTorch large files anywhere in the tree
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+optimizer.pt
+scheduler.pt
+rng_state.pth
+training_args.bin
+
+# Model output folders commonly created by Trainer
+checkpoint-*/
+**/checkpoint-*/
+merged/
+**/merged/
+
+# Local editor files
+.idea/
+.vscode/
+*.swp
+*.swo

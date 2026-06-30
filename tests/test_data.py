@@ -5,10 +5,8 @@ def test_linearize_structured_input_contains_core_fields():
     structured = {
         "subject": "Messi",
         "ball_status": "ground",
-        "ball_owner": "Messi",
-        "time_id": 12,
         "clock": "12'",
-        "touch_event": {"player": "Messi"},
+        "ball_control_state": "slow_down_to_keep_the_ball",
         "nearby_opponent_count": 2,
         "nearby_teammate_count": 1,
         "surrounding_players": [
@@ -32,8 +30,10 @@ def test_linearize_structured_input_contains_core_fields():
     assert text.startswith(TASK_PREFIX)
     assert "subject=Messi" in text
     assert "ball_status=ground" in text
-    assert "touch_player=Messi" in text
+    assert "ball_control_state=slow_down_to_keep_the_ball" in text
     assert "player_2: name=Van Dijk" in text
+    assert "ball_owner=" not in text
+    assert "touch_player=" not in text
 
 
 def test_normalize_record_uses_target_commentary():
@@ -42,10 +42,8 @@ def test_normalize_record_uses_target_commentary():
         "structured_input": {
             "subject": "Messi",
             "ball_status": "ground",
-            "ball_owner": "Messi",
-            "time_id": 12,
             "clock": "12'",
-            "touch_event": {"player": "Messi"},
+            "ball_control_state": "slow_down_to_keep_the_ball",
             "nearby_opponent_count": 2,
             "nearby_teammate_count": 1,
             "surrounding_players": [],

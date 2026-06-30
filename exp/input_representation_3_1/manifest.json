@@ -1,0 +1,13 @@
+{
+  "experiment": "3.1 input representation contrast",
+  "groups": {
+    "A": "Named stable structured text",
+    "B": "Stable value-only sequence without field names",
+    "C": "Named fields with deterministic shuffled order",
+    "D": "Compact raw-feature style encoding"
+  },
+  "base_train": "C:\\Users\\26338\\Desktop\\workspace\\SFC\\data\\sample\\train.jsonl",
+  "base_valid": "C:\\Users\\26338\\Desktop\\workspace\\SFC\\data\\sample\\valid.jsonl",
+  "train_records": 88,
+  "valid_records": 12
+}

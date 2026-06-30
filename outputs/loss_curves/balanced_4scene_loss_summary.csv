@@ -1,0 +1,4 @@
+run,epochs,final_eval_loss,best_eval_loss,state_file,best_checkpoint
+12ep,12,1.6854017972946167,1.6854020357131958,outputs\bart-commentary-balanced-4scene-12ep\checkpoint-132\trainer_state.json,outputs\bart-commentary-balanced-4scene-12ep\checkpoint-132
+20ep,20,1.243593692779541,1.243593692779541,outputs\bart-commentary-balanced-4scene-20ep\checkpoint-220\trainer_state.json,outputs\bart-commentary-balanced-4scene-20ep\checkpoint-220
+50ep,50,0.36722564697265625,0.36722564697265625,outputs\bart-commentary-balanced-4scene-50ep\checkpoint-550\trainer_state.json,outputs\bart-commentary-balanced-4scene-50ep\checkpoint-550

@@ -1,0 +1,49 @@
+group,event_id,reference,prediction,bleu,rouge_l
+A,overlap-isolate-defender-017,Musiala faces Martinez on the right side.,Musiala faces Martinez on the right side.,1.0,1.0
+A,overlap-wait-runner-018,Palmer slows down and waits for Odegaard outside him.,Palmer slows down and waits for Odegaard outside him.,1.0,1.0
+A,overlap-release-pass-019,Yamal releases the pass into Maddison's overlap.,Yamal releases the pass into Maddison's overlap.,1.0,1.0
+A,overlap-carry-lane-020,"Diaz carries down the outside, and Mbappe's delay has created the whole move.","Diaz carries down the outside, and Mbappe's delay has created the whole move.",1.0,1.0
+A,overlap-wait-runner-034,Foden slows down and waits for Pulisic outside him.,Foden slows down and waits for Pulisic outside him.,1.0,1.0
+A,overlap-release-pass-035,Martinelli releases the pass into Alba's overlap.,Martinelli releases the pass into Alba's overlap.,1.0,1.0
+A,underlap-isolate-defender-067,Yamal faces Van Dijk on the right side.,Yamal faces Van Dijk on the right side.,1.0,1.0
+A,underlap-wait-runner-068,Mbappe slows down and waits for Havertz underneath.,Mbappe slows down and waits for Havertz underneath.,1.0,1.0
+A,underlap-release-pass-069,Leao slips the pass into Olise's underlap.,Leao slips the pass into Olise's underlap.,1.0,1.0
+A,underlap-carry-inside-070,"Odegaard carries through the inside channel, and Foden's delay has opened the move.","Odegaard carries through the inside channel, and Foden's delay has opened the move.",1.0,1.0
+A,underlap-wait-runner-084,Messi slows down and waits for Maddison underneath.,Messi slows down and waits for Maddison underneath.,1.0,1.0
+A,underlap-release-pass-085,Saka slips the pass into Diaz's underlap.,Saka slips the pass into Diaz's underlap.,1.0,1.0
+B,overlap-isolate-defender-017,Musiala faces Martinez on the right side.,Musiala faces Martinez on the right side.,1.0,1.0
+B,overlap-wait-runner-018,Palmer slows down and waits for Odegaard outside him.,Palmer slows down and waits for Odegaard outside him.,1.0,1.0
+B,overlap-release-pass-019,Yamal releases the pass into Maddison's overlap.,Yamal releases the pass into Maddison's overlap.,1.0,1.0
+B,overlap-carry-lane-020,"Diaz carries down the outside, and Mbappe's delay has created the whole move.","Diaz carries down the outside, and Mbappe's delay has created the whole move.",1.0,1.0
+B,overlap-wait-runner-034,Foden slows down and waits for Pulisic outside him.,Foden slows down and waits for Pulisic outside him.,1.0,1.0
+B,overlap-release-pass-035,Martinelli releases the pass into Alba's overlap.,Martinelli releases the pass into Alba's overlap.,1.0,1.0
+B,underlap-isolate-defender-067,Yamal faces Van Dijk on the right side.,Yamal faces Van Dijk on the right side.,1.0,1.0
+B,underlap-wait-runner-068,Mbappe slows down and waits for Havertz underneath.,Mbappe slows down and waits for Havertz underneath.,1.0,1.0
+B,underlap-release-pass-069,Leao slips the pass into Olise's underlap.,Leao slips the pass into Olise's underlap.,1.0,1.0
+B,underlap-carry-inside-070,"Odegaard carries through the inside channel, and Foden's delay has opened the move.","Odegaard carries through the inside channel, and Foden's delay has opened the move.",1.0,1.0
+B,underlap-wait-runner-084,Messi slows down and waits for Maddison underneath.,Messi slows down and waits for Maddison underneath.,1.0,1.0
+B,underlap-release-pass-085,Saka slips the pass into Diaz's underlap.,Saka slips the pass into Diaz's underlap.,1.0,1.0
+C,overlap-isolate-defender-017,Musiala faces Martinez on the right side.,Musiala faces Olise on the right side.,0.5946035575013605,0.8571428571428571
+C,overlap-wait-runner-018,Palmer slows down and waits for Odegaard outside him.,Palmer slows down and waits for Odegaard underneath.,0.761894894736741,0.823529411764706
+C,overlap-release-pass-019,Yamal releases the pass into Maddison's overlap.,Yamal releases the pass into Maddison's overlap.,1.0,1.0
+C,overlap-carry-lane-020,"Diaz carries down the outside, and Mbappe's delay has created the whole move.","Diaz carries down the outside, and Mbappe's delay has created the whole move.",1.0,1.0
+C,overlap-wait-runner-034,Foden slows down and waits for Pulisic outside him.,Foden slows down and waits for Pulisic underneath.,0.761894894736741,0.823529411764706
+C,overlap-release-pass-035,Martinelli releases the pass into Alba's overlap.,Martinelli releases the pass into Alba's overlap.,1.0,1.0
+C,underlap-isolate-defender-067,Yamal faces Van Dijk on the right side.,Yamal faces Van Dijk on the right side.,1.0,1.0
+C,underlap-wait-runner-068,Mbappe slows down and waits for Havertz underneath.,Mbappe slows down and waits for Havertz underneath.,1.0,1.0
+C,underlap-release-pass-069,Leao slips the pass into Olise's underlap.,Leao slips the pass into Olise's underlap.,1.0,1.0
+C,underlap-carry-inside-070,"Odegaard carries through the inside channel, and Foden's delay has opened the move.","Odegaard carries through the inside channel, and Foden's delay has opened the move.",1.0,1.0
+C,underlap-wait-runner-084,Messi slows down and waits for Maddison underneath.,Messi slows down and waits for Maddison underneath.,1.0,1.0
+C,underlap-release-pass-085,Saka slips the pass into Diaz's underlap.,Saka slips the pass into Diaz's underlap.,1.0,1.0
+D,overlap-isolate-defender-017,Musiala faces Martinez on the right side.,Musiala faces Martinez on the right side.,1.0,1.0
+D,overlap-wait-runner-018,Palmer slows down and waits for Odegaard outside him.,Palmer slows down and waits for Odegaard outside him.,1.0,1.0
+D,overlap-release-pass-019,Yamal releases the pass into Maddison's overlap.,Yamal releases the pass into Maddison's overlap.,1.0,1.0
+D,overlap-carry-lane-020,"Diaz carries down the outside, and Mbappe's delay has created the whole move.","Diaz carries down the outside, and Mbappe's delay has created the whole move.",1.0,1.0
+D,overlap-wait-runner-034,Foden slows down and waits for Pulisic outside him.,Foden slows down and waits for Pulisic outside him.,1.0,1.0
+D,overlap-release-pass-035,Martinelli releases the pass into Alba's overlap.,Martinelli releases the pass into Alba's overlap.,1.0,1.0
+D,underlap-isolate-defender-067,Yamal faces Van Dijk on the right side.,Yamal faces Van Dijk on the right side.,1.0,1.0
+D,underlap-wait-runner-068,Mbappe slows down and waits for Havertz underneath.,Mbappe slows down and waits for Havertz underneath.,1.0,1.0
+D,underlap-release-pass-069,Leao slips the pass into Olise's underlap.,Leao slips the pass into Olise's underlap.,1.0,1.0
+D,underlap-carry-inside-070,"Odegaard carries through the inside channel, and Foden's delay has opened the move.","Odegaard carries through the inside channel, and Foden's delay has opened the move.",1.0,1.0
+D,underlap-wait-runner-084,Messi slows down and waits for Maddison underneath.,Messi slows down and waits for Maddison underneath.,1.0,1.0
+D,underlap-release-pass-085,Saka slips the pass into Diaz's underlap.,Saka slips the pass into Diaz's underlap.,1.0,1.0
